@@ -3,8 +3,7 @@ import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 import org.studyeasy.car.Corolla;
 import org.studyeasy.car.Swift;
-import org.studyeasy.specs.V6;
-import org.studyeasy.specs.V8;
+import org.studyeasy.specs.EngineType;
 
 /**
  
@@ -27,14 +26,18 @@ public class AppConfig {
 		return new Swift();
 	}
 	
-	@Bean("v6")
-	public V6 v6() {
-		return new V6();
+	/*
+	 * Injenção de construtor
+	 */
+	@Bean("UnknownEngine")
+	public EngineType type() {
+		return new EngineType();
 	}
 	
-	@Bean("v8")
-	public V8 v8() {
-		return new V8();
+	@Bean("V6Engine")
+	public EngineType V6type() {
+		return new EngineType("V6 Engine");
 	}
+	
 
 }
