@@ -1,15 +1,23 @@
 package org.studyeasy.car;
 
-import org.springframework.stereotype.Component;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.studyeasy.interfaces.Car;
+import org.studyeasy.interfaces.Engine;
 
-@Component("swift")
 public class Swift implements Car {
 
+	//@Autowired
+	@Autowired(required = false)
+	@Qualifier("v6")
+	//@Qualifier("v8")
+	Engine engine;
+	
 	@Override
 	public void specs() {
 		// TODO Auto-generated method stub
-		System.out.println("Hatback from Suzuki");
+		//System.out.println("Hatback from Suzuki");
+		System.out.println("Hatback from Suzuki with engine as: " + engine.specs());
 
 	}
 

@@ -1,9 +1,8 @@
 package org.studyeasy.specs;
 
-import org.springframework.stereotype.Component;
 import org.studyeasy.interfaces.Engine;
 
-@Component("v6")
+
 public class V6 implements Engine {
 
 	@Override
