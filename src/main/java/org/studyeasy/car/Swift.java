@@ -9,8 +9,8 @@ public class Swift implements Car {
 
 	//@Autowired
 	@Autowired(required = false)
-	@Qualifier("v6")
-	//@Qualifier("v8")
+	//@Qualifier("UnknownEngine")
+	@Qualifier("V6Engine")
 	Engine engine;
 	
 	@Override
